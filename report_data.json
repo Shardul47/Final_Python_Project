@@ -1,0 +1,34 @@
+[
+    {
+        "Patient ID": "45",
+        "Name": "Krishna",
+        "Age": "19",
+        "Gender": "M",
+        "Contact": "87916694**",
+        "Disease": "Cough"
+    },
+    {
+        "Patient ID": "15",
+        "Name": "Abhay",
+        "Age": "18",
+        "Gender": "M",
+        "Contact": "879166",
+        "Disease": "cold"
+    },
+    {
+        "Patient ID": "16",
+        "Name": "Vivek",
+        "Age": "16",
+        "Gender": "m",
+        "Contact": "69645310",
+        "Disease": "Cold"
+    },
+    {
+        "Patient ID": "1",
+        "Name": "Kirti Gaur",
+        "Age": "20",
+        "Gender": "F",
+        "Contact": "9917014***",
+        "Disease": "Cold"
+    }
+]
